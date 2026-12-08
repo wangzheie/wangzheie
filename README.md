@@ -49,7 +49,7 @@ Here are some ideas to get you started:
 
 <img align="right" width="88" src="https://th.bing.com/th/id/R.8da91130f80ff6e4a322e6032ed55e14?rik=oUp77AwHJLrhxA&riu=http%3a%2f%2fpic.imeitou.com%2fuploads%2fallimg%2f240327%2f10-24032G60315.jpg&ehk=SFKJJ6SHEvG0ZDz8nswrimvaX2CJlasFFX8r1sGOlFA%3d&risl=&pid=ImgRaw&r=0" />
 
-<p>&emsp;&emsp;hello，我是jie>0<来自西安理工大学。热爱自动驾驶、嵌入式、无人机航模、旅行。</p>
+<p>&emsp;&emsp;hello，我是jie>0<。热爱自动驾驶、嵌入式、无人机航模、旅行。</p>
 <p>&emsp;&emsp;热爱嵌入式和自动驾驶行业，希望能成为一名优秀的自动驾驶or嵌入式工程师。</p>
 <p>&emsp;&emsp;如果你对我感兴趣，请联系微信wzj1345611597,下面展示一些我的个人经历</p>
 
